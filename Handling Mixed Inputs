@@ -1,0 +1,4 @@
+n=int(input())
+b=str(input())
+print(n)
+print(b)
