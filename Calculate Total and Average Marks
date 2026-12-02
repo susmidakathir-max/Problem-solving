@@ -1,0 +1,11 @@
+n1=input()
+print(f"Student Name: {n1}")
+mark1=int(input())
+mark2=int(input())
+mark3=int(input())
+mark4=int(input())
+mark5=int(input())
+tot=mark1+mark2+mark3+mark4+mark5
+print(f"Total Marks: {tot}")
+aver = tot / 5
+print(f"Average Marks: {aver:.2f}")
