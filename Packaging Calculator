@@ -1,0 +1,4 @@
+items = int(input("Enter total number of items: "))
+capacity = int(input("Enter box capacity: "))
+boxes = (items + capacity - 1) // capacity
+print("Minimum Boxes Required:", boxes)
