@@ -1,0 +1,9 @@
+col=input()
+if col=="Red":
+  print("Stop")
+elif col== "Yellow":
+  print("Get Ready")
+elif col== "Green":
+  print("Go")
+else:
+  print("Invalid signal")
