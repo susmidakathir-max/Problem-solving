@@ -1,0 +1,10 @@
+n=int(input())
+if n<=100:
+  bill=n*2
+elif n<=200:
+  bill=(100*2)+(n-100)*3
+elif n<=300:
+  bill=(100*2)+(100*3)+(n-200)*5
+else:
+  bill=(100*2)+(100*3)+(100*5)+(n-300)*7
+print(f"Electricity Bill: Rs. {bill}")
