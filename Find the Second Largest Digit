@@ -1,0 +1,14 @@
+n=abs(int(input()))
+maxo=maxs=-1
+if n==0:
+  print("-1")
+else:
+  while n>0:
+      d=n%10
+      if d>maxo:
+        maxs=maxo
+        maxo=d
+      elif d<maxo and d>maxs:
+        maxs=d
+      n=n//10
+  print(maxs)
