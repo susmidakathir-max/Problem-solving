@@ -1,0 +1,22 @@
+a=int(input())
+p=int(input())
+if a<12:
+  bo=p*0.5
+  fs=p-bo
+  print(f"Discount: Rs. {bo:.1f}")
+  print(f"Final Ticket Price: Rs. {fs:.1f}")
+elif a<=25:
+  bo=p*0.2
+  fs=p-bo
+  print(f"Discount: Rs. {bo:.1f}")
+  print(f"Final Ticket Price: Rs. {fs:.1f}")
+elif a<=59:
+  bo=0
+  fs=p-bo
+  print(f"Discount: Rs. {bo:.1f}")
+  print(f"Final Ticket Price: Rs. {fs:.1f}")
+else:
+  bo=p*0.3
+  fs=p-bo
+  print(f"Discount: Rs. {bo:.1f}")
+  print(f"Final Ticket Price: Rs. {fs:.1f}")
