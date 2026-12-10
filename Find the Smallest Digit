@@ -1,0 +1,11 @@
+ num=abs(int(input()))
+if num==0:
+  print("0")
+else:
+ minn=10
+ while num>0:
+  d=num%10
+  if d<minn:
+    minn=d
+  num=num//10
+print(minn)
