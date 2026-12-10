@@ -1,0 +1,22 @@
+amt=int(input())
+
+if amt > 10000:
+    dis=amt*0.20
+    final=amt-dis
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {final:.2f}")
+elif amt >=5000 and amt<=10000:
+    dis=amt*0.10
+    final=amt-dis
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {final:.2f}")
+elif amt>=2000 and amt<5000:
+    dis=amt*0.05
+    final=amt-dis
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {final:.2f}")
+else:
+    dis=0
+    final=amt
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {final:.2f}")
